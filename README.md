@@ -15,9 +15,12 @@ He realizado formación en las siguientes áreas:
 
 Estoy desarrollando proyectos prácticos para aplicar lo aprendido y mejorar mis habilidades:
 
-- **Turismo de Canarias:** proyecto de análisis y visualización de datos con Power BI, utilizando información del ISTAC.
-- **SQL:** proyecto de análisis de datos sobre viviendas vacacionales en Canarias.
+### Proyectos
 
+Estoy desarrollando proyectos prácticos para aplicar lo aprendido y mejorar mis habilidades:
+
+- **[Turismo de Canarias (Power BI)](https://github.com/cristobal-1492/turismo-canarias-powerbi):** análisis y visualización de datos turísticos utilizando información oficial del ISTAC.
+- **[Proyecto SQL](https://github.com/cristobal-1492/vivienda-vacacional-canarias-sql):** análisis de datos sobre viviendas vacacionales en Canarias (en desarrollo).
 Iré incorporando nuevos proyectos a medida que avance.
 
 ### Experiencia profesional
